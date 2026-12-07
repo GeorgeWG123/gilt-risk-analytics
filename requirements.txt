@@ -1,0 +1,7 @@
+numpy
+pandas>=2.1        # the tables use DataFrame.map
+scipy
+matplotlib>=3.4    # bar labels on the DV01 chart
+requests
+openpyxl           # reads the Bank of England spreadsheets
+jupyter            # to run the notebook

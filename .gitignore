@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# Numbers copy of IUDSNPY.csv, not used by the code
+IUDSNPY.numbers
+
+# Copies of the downloaded data. The notebook downloads fresh data on every run and only falls back on
+# these copies if a site can't be reached. Uncomment to leave them out of the repo.
+# BoE_spot_curve.csv
+# IUDSNPY.csv
+# bank_holidays.json
